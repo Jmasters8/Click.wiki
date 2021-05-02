@@ -5,10 +5,9 @@ Click is a game that allows you to flex your clicking muscles, testing your spee
 ## Functionality & MVPs
 During a complete round of Click, a player will be able to:
  - Start, pause, and end the game.
- - Choose which song(level) they would like to play
  - Increase their score by typing clicking arrow keys at the correct time
 Apart from actual gameplay functionality, Click will also include:
- - A modal to describe the concept of the game and how to paly.
+ - Directions/controls that describe the concept of the game and how to play, as well as controls.
  - A production README
 
 ## Wireframes
