@@ -1,6 +1,6 @@
 # Click
 ## Background
-Clickis a game that allows you to flex your clicking muscles, testing your speed and efficiency. When the game starts, a song plays in the background and directional arrows fall from the top of the screen. The player will then have to press the correct keys at the correct time when they fall to a certain point. Score increases for every correct arrow key pressed at the right time. The game ends when the song is over and your score will be displayed. 
+Click is a game that allows you to flex your clicking muscles, testing your speed and efficiency. When the game starts, a song plays in the background and directional arrows fall from the top of the screen. The player will then have to press the correct keys at the correct time when they fall to a certain point. Score increases for every correct arrow key pressed at the right time. The game ends when the song is over and your score will be displayed. 
 
 ## Functionality & MVPs
 During a complete round of Click, a player will be able to:
