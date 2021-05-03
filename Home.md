@@ -6,7 +6,7 @@ Click is a game that allows you to flex your clicking muscles, testing your spee
 During a complete round of Click, a player will be able to:
  - Start, pause, and end the game.
  - Increase their score by typing clicking arrow keys at the correct time
- - Directional arrows will fall and and be in sync with the rhythm of the song
+ - Directional arrows will fall and be in sync with the rhythm of the song
  - Arrows will stop once song stops
 
 Apart from actual gameplay functionality, Click will also include:
